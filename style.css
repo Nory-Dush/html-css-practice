@@ -1,6 +1,50 @@
+/* ---------- COLORS ----------
+   Set once here, use anywhere with var(--name). */
+
+:root {
+    --bg: #611616;
+    --text: #55ebe9;
+    --mauve: #4dc7ec;
+    --almond: #63f1b6;
+}
 body {
-    background-color: rgb(230, 254, 224);
-    color: rgb(18, 65, 28); 
+    background-color: rgb(141, 45, 45);
+    color: rgb(105, 247, 232); 
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    margin: 20px;    
+    margin: 20px;
+    text-align: center;    
+}
+
+h1{
+    background-color: rgb(68, 237, 198);
+}
+
+p, ul, ol, table {
+    max-width: 600px;
+    margin: 0 auto 1em auto;
+    text-align: left;
+}
+
+table {
+    background-color: rgb(85, 24, 22);
+    color: rgb(140, 31, 31);
+    width: 60%;
+}
+
+th, td {
+    background-color: rgb(68, 237, 198);
+    border: 1px;
+
+}
+
+a {
+    color: rgb(102, 217, 225);
+}
+
+a:hover {
+    color:rgb(255, 0, 0);
+}
+
+img {
+    width: 400px;
 }
